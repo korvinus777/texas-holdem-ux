@@ -77,6 +77,19 @@ const Login = () => {
               autoComplete="current-password"
             />
           </FormGroup>
+          <div style={{ textAlign: 'right', marginTop: '-0.25rem', marginBottom: '0.75rem' }}>
+            <Link
+              to="/forgot-password"
+              style={{
+                fontSize: '0.875rem',
+                color: '#21a68e',
+                fontWeight: '500',
+                textDecoration: 'underline',
+              }}
+            >
+              Forgot password?
+            </Link>
+          </div>
           <Button type="submit" primary disabled={loading}>
             {loading ? 'Logging in...' : 'Login'}
           </Button>
